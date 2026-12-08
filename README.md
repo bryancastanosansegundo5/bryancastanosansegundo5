@@ -1,18 +1,33 @@
 # 👋 ¡Hola! Soy Bryan Castaño
-<em><small>Desarrollador Full Stack – Java · Spring Boot · JavaScript · React · WordPress · PHP</small></em>
+<em><small>Desarrollador Full Stack – .NET · Java · Spring Boot · JavaScript · React · PHP</small></em>
 
-Soy un **desarrollador full stack** con experiencia en **Java, Spring Boot,JavaScript, React, WordPress y PHP**, especializado en construir soluciones web completas y optimizadas.  
-Me gusta crear interfaces atractivas, optimizar el rendimiento y aprender tecnologías que me permitan aportar más valor en cada proyecto.
+Trabajo a diario con **.NET y SQL Server** personalizando un ERP, integrando APIs REST y automatizando procesos.
+En mis proyectos personales construyo aplicaciones completas con **Java/Spring Boot y React**, algunas con **IA integrada**.
+Actualmente me formo en **Inteligencia Artificial y Big Data**.
+
+---
+
+## 💼 Experiencia
+
+- **Software Developer y Nuevas Tecnologías** · Grupo TecoZam · *Sep 2025 – Actualidad*
+  ERP con VB.NET y SQL Server, APIs REST y automatización de procesos.
+- **Desarrollador Full Stack** · Questión de Imagen Comunicación · *May – Ago 2025*
+  Webs a medida con WordPress, PHP y JavaScript; hosting, dominios y DNS.
+- **Desarrollador Web** · Serbatic S.A. · *Mar – Jun 2025*
+  Tienda online y app de evaluación de candidatos con React y Spring Boot.
+- **Consultor Tecnológico** · Serinza Solution SL · *Dic 2023 – Sep 2024*
 
 ---
 
 ## 🚀 Proyectos destacados
-- **Tienda Online Full Stack** — Java, Spring Boot, React, Git  
-  Backend y frontend completos: gestión de productos, usuarios y pedidos.
-- **App de Evaluación de Candidatos** — React + Spring Boot  
-  Implementación de lógica de evaluación (vectorización) y API en Spring Boot.
-- **Webs a medida con WordPress/PHP** — Integración de APIs, optimización y gestión de hosting/DNS.
-- **Portales y eCommerce** — Digitalización e integración para administraciones y empresas.
+
+| Proyecto | Qué es | Stack | Enlaces |
+| --- | --- | --- | --- |
+| 🌉 **Visor 3D de viaductos** | Visualización interactiva en 3D para explorar la estructura de dos viaductos y cada uno de sus elementos | React · Three.js · Tailwind CSS | [Demo](https://zonas-de-trabajo.vercel.app/viaducto3d) |
+| 🖥️ **BCcomponentes** | Tienda online full stack con gestión de productos y un **asistente de IA** integrado en la compra | Java · Spring Boot · Spring AI · MySQL · React | [Demo](https://b-ccomponentes-front.vercel.app/) · [Repo](https://github.com/bryancastanosansegundo5/BCcomponentesFront) |
+| 🛒 **Lista de la compra** | PWA colaborativa con listas compartidas, roles, invitaciones, historial de precios y **lectura de tickets con IA** | React · Cloudflare Workers · SQLite | [Demo](https://compra.bryancas.qzz.io) |
+| 🏋️ **PesApp** | App de peso corporal y entrenamientos con **sincronización offline** y autenticación JWT | Java · Spring Boot · MySQL · React | [Demo](https://pesapp.bryancas.qzz.io/) · [Back](https://github.com/bryancastanosansegundo5/PesAppBackEnd) · [Front](https://github.com/bryancastanosansegundo5/PesAppFrontEnd) |
+| ⚽ **MiPlantilla** | Creador de plantillas de fútbol que sugiere onces según química, presupuesto y una nota propia, con **extensión de navegador** para importar tu club | React · Node.js | [Demo](https://futsite.bryancas.qzz.io/) |
 
 ---
 
@@ -20,44 +35,48 @@ Me gusta crear interfaces atractivas, optimizar el rendimiento y aprender tecnol
 
 ### Backend
 <div>
-  <img src="./images/java.svg" alt="Java" width="6%" title="Java"/>
-  <img src="./images/springboot.png" alt="Spring Boot" width="6%" title="Spring Boot"/>
-  <img src="./images/php.svg" alt="PHP" width="6%" title="PHP"/>
-  <img src="./images/nodejs.svg" alt="Node.js" width="6%" title="Node.js"/>
-  <img src="./images/express.svg" alt="Express" width="6%" title="Express"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" width="6%" title="Java"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="6%" title="Spring Boot"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="6%" title="PHP"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="6%" title="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="6%" title="Express"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" alt=".NET" width="6%" title=".NET"/>
 </div>
 
 ### Frontend
 <div>
-  <img src="./images/html-5.svg" alt="HTML5" width="6%" title="HTML5"/>
-  <img src="./images/css-3.svg" alt="CSS3" width="6%" title="CSS3"/>
-  <img src="./images/javascript.svg" alt="JavaScript" width="6%" title="JavaScript"/>
-  <img src="./images/react.svg" alt="React" width="6%" title="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="6%" title="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="6%" title="CSS3"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="6%" title="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="6%" title="React"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/astro/astro-original.svg" alt="Astro" width="6%" title="Astro"/>
 </div>
 
 ### Bases de datos
 <div>
-  <img src="./images/mysql.svg" alt="MySQL" width="6%" title="MySQL"/>
-  <img src="./images/sqlite.svg" alt="SQLite" width="6%" title="SQLite"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="6%" title="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" width="6%" title="SQLite"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="6%" title="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" width="6%" title="SQL Server"/>
 </div>
 
 ### Herramientas
 <div>
-  <img src="./images/git.svg" alt="Git" width="6%" title="Git"/>
-  <img src="./images/visual-studio-code.svg" alt="VS Code" width="6%" title="Visual Studio Code"/>
-  <img src="./images/nodemon.svg" alt="Nodemon" width="6%" title="Nodemon"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="6%" title="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="6%" title="Visual Studio Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodemon/nodemon-original.svg" alt="Nodemon" width="6%" title="Nodemon"/>
 </div>
 
 ---
 
 ## 📚 Formación en curso
 <div>
-  <img src="./images/JUnit5.png" alt="JUnit 5" width="6%" title="JUnit 5"/>
-  <img src="./images/python.svg" alt="Python" width="6%" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/junit/junit-original.svg" alt="JUnit 5" width="6%" title="JUnit 5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="6%" title="Python"/>
 </div>
 
-- Profundizando en **JUnit 5** para testing automatizado.  
-- Aprendiendo **Python** para ampliar capacidades backend.  
+- Curso de especialización en **Inteligencia Artificial y Big Data**: Python, Machine Learning y PostgreSQL.
+- Profundizando en **JUnit 5** para testing automatizado.
 - Mejorando **inglés técnico** con el objetivo de certificar nivel.
 
 ---
@@ -66,13 +85,10 @@ Me gusta crear interfaces atractivas, optimizar el rendimiento y aprender tecnol
 | <a href="https://github.com/bryancastanosansegundo5"><img align="center" src="https://github-readme-stats.vercel.app/api?username=bryancastanosansegundo5&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true&count_private=true&cache_seconds=7200&v=1" alt="Stats"/></a> | <a href="https://github.com/bryancastanosansegundo5"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryancastanosansegundo5&layout=compact&theme=buefy&hide_border=true&langs_count=6&cache_seconds=7200&v=1" alt="Top Langs"/></a> |
 | --- | --- |
 
-
-![](https://komarev.com/ghpvc/?username=bryancas&color=blue)
-
 ---
 
 ## 📫 Contacto
-- 🌐 [bryancas.com](https://bryancas.com)
+- 🌐 [bryancas.qzz.io](https://bryancas.qzz.io)
 - 💼 [LinkedIn](https://www.linkedin.com/in/bryan-castaño-san-segundo)
 - ✉️ **bryan.sanse@gmail.com**
 
