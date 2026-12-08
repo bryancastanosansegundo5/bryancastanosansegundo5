@@ -82,8 +82,8 @@ Actualmente me formo en **Inteligencia Artificial y Big Data**.
 ---
 
 ## 📈 Estadísticas
-| <a href="https://github.com/bryancastanosansegundo5"><img align="center" src="https://github-readme-stats.vercel.app/api?username=bryancastanosansegundo5&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true&count_private=true&cache_seconds=7200&v=1" alt="Stats"/></a> | <a href="https://github.com/bryancastanosansegundo5"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bryancastanosansegundo5&layout=compact&theme=buefy&hide_border=true&langs_count=6&cache_seconds=7200&v=1" alt="Top Langs"/></a> |
-| --- | --- |
+<a href="https://github.com/bryancastanosansegundo5"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bryancastanosansegundo5&theme=transparent" alt="Estadísticas" height="180"/></a>
+<a href="https://github.com/bryancastanosansegundo5"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bryancastanosansegundo5&theme=transparent" alt="Lenguajes más usados" height="180"/></a>
 
 ---
 
